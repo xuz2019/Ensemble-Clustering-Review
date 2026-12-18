@@ -1,0 +1,87 @@
+ID,Name,Samples,Features,Classes
+D1,GLIOMA,50,4434,4
+D2,orlraws10P,100,10304,10
+D3,ALLAML,72,7129,2
+D4,warpAR10P,130,2400,10
+D5,Zoo,101,16,7
+D6,Appendicitis,106,7,2
+D7,Prostate_GE,102,5966,2
+D8,CLL_SUB_111,111,11340,3
+D9,En_warpPIE10P,210,2420,10
+D10,Yale,165,1024,15
+D11,TOX_171,171,5748,4
+D12,warpPIE10P,210,2420,10
+D13,Lung,203,3312,5
+D14,Seed,210,7,3
+D15,Wine,178,13,3
+D16,SMK_CAN_187,187,19993,2
+D17,Aggregation,788,2,7
+D18,Land Mines,338,3,5
+D19,Arcene,200,10000,2
+D20,Ecoli,336,7,8
+D21,Heart Failure Clinical Records,299,12,2
+D22,ORL,400,1024,40
+D23,COIL20,1440,1024,20
+D24,Wholesale Customers,440,7,3
+D25,Balance,625,4,3
+D26,UMIST,574,644,20
+D27,Breast (Diagnostic),569,30,2
+D28,Glass,214,9,6
+D29,Foresttype,523,27,4
+D30,Breast Cancer Wisconsin,699,9,2
+D31,Auction Verification,2043,7,2
+D32,CNAE-9,1080,856,9
+D33,RELATHE,1427,4322,2
+D34,Absenteeism at work,740,19,19
+D35,Maternal Health Risk,1014,6,3
+D36,Ring,1000,2,2
+D37,Vehicle,846,18,4
+D38,BASEHOCK,1993,4862,2
+D39,PCMAC,1943,3289,2
+D40,Image Segmentation,2310,19,7
+D41,Wireless Indoor Localization,2000,7,4
+D42,Iranian Churn,3150,13,2
+D43,SPF,1941,27,7
+D44,Yeast,1484,8,10
+D45,Website Phishing,1353,9,3
+D46,Semeion,1593,256,10
+D47,MF,2000,649,10
+D48,Seismic Bumps,2584,18,2
+D49,Cardiotocography_3classes,2126,21,3
+D50,Cardiotocography_10classes,2126,21,10
+D51,Obesity,2111,16,7
+D52,Room Occupancy Estimation,10129,16,4
+D53,Caltech20,2386,30000,20
+D54,Phishing,2456,30,2
+D55,Sensor_Readings_2,5456,2,4
+D56,MEU-Mobile KSD,2856,71,56
+D57,AIDS Clinical Trial Group Study 175,2139,23,2
+D58,Chess,3196,36,2
+D59,Sensor_Readings_4,5456,4,4
+D60,WFRN,5456,24,4
+D61,IS,2310,19,7
+D62,TUANDROMD,4464,241,2
+D63,Sensor_Readings_24,5456,24,4
+D64,Madelon,2600,500,2
+D65,FCT,3780,54,7
+D66,Abalone,4177,8,3
+D67,Texture,5500,40,11
+D68,Rice,3810,7,2
+D69,MNIST,5000,784,10
+D70,Statlog (Landsat Satellite),6435,36,6
+D71,Students’ Dropout and Academic Success,4424,36,3
+D72,LS,6435,36,6
+D73,ISOLET,7797,617,26
+D74,Gender Gap in Spanish WP,4746,18,3
+D75,Page Blocks,5473,10,5
+D76,Waveform Noise (Version1),5000,40,3
+D77,Waveform,5000,21,3
+D78,Optdigits,5620,64,10
+D79,ODR,5620,64,10
+D80,Wine Quality,6497,12,2
+D81,Thyroid,7200,5,3
+D82,Crowdsourced Mapping,10845,29,6
+D83,USPS,11000,256,10
+D84,PD,10992,16,10
+D85,HTRU2,17898,8,2
+D86,Letter Recognition,20000,16,26

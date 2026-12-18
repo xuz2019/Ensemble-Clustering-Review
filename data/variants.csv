@@ -1,0 +1,77 @@
+ID,PaperID,Venue,Year,Setup
+M1,C131,Information Fusion,2020,None
+M2,C68,AAAI,2024,"$\lambda\in\{0.01,0.02,0.04,0.08,0.1,0.2\}$, $\gamma\in\{0.1,0.5,1,5,10,50\}$"
+M3,C68,AAAI,2024,"$\lambda\in\{0.01,0.02,0.04,0.08,0.1,0.2\}$, $\gamma\in\{0.1,0.5,1,5,10,50\}$"
+M4,C112,AAAI,2021,$\lambda = 0.002$
+M5,C112,AAAI,2021,$\lambda = 0.002$
+M6,C137,IEEE TPAMI,2005,None
+M7,C122,IEEE TNNLS,2024,"$\alpha\in\{0.70,0.75,0.80\}$, $\lambda\in\{0.001,0.01,0.1,0.2,\ldots,1,10,100\}$"
+M8,C128,Neurocomputing,2019,"$\lambda=10^j$, $j=-3,\ldots,3$"
+M9,C77,ACM MM,2023,"$(\alpha,\beta)=(0.05,7)$ or $\{0.01,0.05,0.09\}\times\{1,5,9\}$"
+M10,C83,AAAI,2021,None
+M11,C133,Bioinformatics,2010,DC = $0.9$
+M14,C8,ACM CIKM,2016,"$\lambda_1,\lambda_2\in\{10^{-4},10^{-3},10^{-2},10^{-1},1\}$"
+M15,C8,ACM CIKM,2016,"$\lambda_1,\lambda_2\in\{10^{-4},10^{-3},10^{-2},10^{-1},1\}$"
+M16,C21,IEEE TKDE,2025,"$\lambda=0.06:0.01:0.09$, $\eta,\theta=0.6:0.1:1$"
+M17,C10,IEEE TKDE,2017,None
+M18,C50,IEEE TCSVT,2025,"$\lambda \in \{10^{-4},10^{-3},10^{-2},10^{-1}\}$; $\gamma \in \{10^{-3},10^{-2},10^{-1},1\}$"
+M19,C132,Pattern Recognition,2015,None
+M20,C135,ECML PKDD,2009,None
+M21,C9,IJCAI,2017,$\lambda_1 = 1$; $\lambda_2 = 0.01$
+M22,C63,ACM TKDD,2023,$\lambda=0.1:0.1:0.5$
+M23,C63,ACM TKDD,2023,"$\lambda\in\{0.01,0.04,0.07,0.1\}$"
+M24,R65,JIIS,2014,None
+M25,G42,IEEE TKDE,2024,"$\alpha=0.85$, $\beta\in\{10,20\}$"
+M26,G52,Information Fusion,2022,"$\lambda=10^j$, $j=-3,\ldots,3$"
+M27,G53,Neurocomputing,2015,$\beta = 2$; $\alpha = 0.5$
+M28,G53,Neurocomputing,2015,$\beta = 2$; $\alpha = 0.5$
+M29,G57,IEEE TSMCS,2021,"$t\in\{5,10,20,30,40\}$"
+M30,G57,IEEE TSMCS,2021,"$t\in\{5,10,20,30,40\}$"
+M31,G55,IEEE TKDE,2016,$K = \lfloor \sqrt{n}/2 \rfloor$; $T = \lfloor \sqrt{n}/2 \rfloor$
+M32,G55,IEEE TKDE,2016,$K = \lfloor \sqrt{n}/2 \rfloor$; $T = \lfloor \sqrt{n}/2 \rfloor$
+M33,G55,IEEE TKDE,2016,$K = \lfloor \sqrt{n}/2 \rfloor$; $T = \lfloor \sqrt{n}/2 \rfloor$
+M34,G55,IEEE TKDE,2016,$K = \lfloor \sqrt{n}/2 \rfloor$; $T = \lfloor \sqrt{n}/2 \rfloor$
+M35,A2,ACM TKDD,2023,"$\gamma=10^i$, $\mu_1=10^j$, $i=-6,\ldots,0$, $j=-3,\ldots,3$"
+M36,G58,ICML,2004,None
+M37,G43,AAAI,2021,"$\gamma=10^j$, $j=-5,\ldots,5$"
+M38,G9,IJCAI,2025,"$\alpha=0.90:0.01:1$, anchors $\max(2,K-1),\ldots,K+3$"
+M39,P43,SDM,2004,None
+M40,P44,IEEE TPAMI,2005,None
+M41,P40,IEEE TPAMI,2008,None
+M42,P37,Pattern Recognition,2016,$\tau = \sqrt{N}/2$
+M43,P2,IEEE TPAMI,2025,"$\lambda_1=0.001$, $\lambda_2=10^j$, $j=-5,\ldots,1$"
+M44,P3,ICML,2025,"$\alpha=0.05:0.05:1$, $\lambda=1$"
+M45,P42,IEEE TKDE,2015,None
+M46,W173,Pattern Recognition Letters,2011,"Retained partitions $\in\{4,8,10,12,16,20\}$"
+M47,W174,IEEE TNNLS,2016,$\lambda = 0.5$; $NB = 10$
+M12,C13,IEEE TCYB,2018,"$\theta\in\{0.2,0.4,0.6,0.8,1\}$"
+M13,C13,IEEE TCYB,2018,"$\theta\in\{0.2,0.4,0.6,0.8,1\}$"
+M48,W168,IEEE TCYB,2022,"Fixed neighborhood and weighting rules, no grid search"
+M49,W168,IEEE TCYB,2022,"Fixed neighborhood and weighting rules, no grid search"
+M50,W168,IEEE TCYB,2022,"Fixed neighborhood and weighting rules, no grid search"
+M51,W177,Information Fusion,2006,15 candidates (fixed)
+M52,W16,IEEE TNNLS,2021,"$\gamma=4j^2$, $j=0,\ldots,9$"
+M53,W171,Pattern Recognition,2010,$T_0 = 10^2$; $b = 0.98$; $r_{\max} = 10^4$
+M54,W117,ICDM,2013,None
+M55,W117,ICDM,2013,None
+M56,W117,ICDM,2013,None
+M57,W176,Bioinformatics,2007,None
+M58,U65,Applied Artificial Intelligence,2008,None
+M59,U70,Artificial Intelligence in Medicine,2009,"$m\in\{1.1,2\}$"
+M60,U66,KBS,2016,None
+M61,U67,Information Sciences,2017,None
+M62,U60,FSS,2021,"$\phi\in\{0.5,0.8,1,1.2,1.4\}$"
+M63,U49,IEEE TFS,2023,None
+M64,U49,IEEE TFS,2023,None
+M65,R13,IEEE TNNLS,2025,"$\alpha=10^{-5}$, 10 neighbors, 100 iterations"
+M66,R55,Pattern Recognition,2023,"80 epochs, learning rate $10^{-4}$, $\lambda_1=\lambda_2=1$"
+M67,R51,Bioinformatics,2023,"Bipartite consensus only, no encoder tuning"
+M68,R19,ICME,2024,"10 consensus iterations, 50 $k$-means replicates"
+M69,R14,Information Sciences,2025,"5 models, 12 rounds, 1,000 contrastive steps"
+M70,R22,IEEE TITS,2024,"10 neighbors, 150 fine-tuning epochs"
+M71,S42,Pattern Recognition,2009,None
+M72,S41,IJAR,2019,"$\alpha=0.5:0.05:0.9$, $\beta=1-\alpha$, $\lambda=0.01$, $\gamma=0.8$"
+M73,S43,Artificial Intelligence Review,2014,$\alpha = 0.3$
+M74,S37,Information Fusion,2025,"Anchors $2^j$, $j=\min(6,L),\ldots,L$, $L=\lfloor\log_2 n\rfloor$, 5 neighbors"
+M75,S44,IEEE TKDE,2023,None
+M76,S45,IEEE TKDE,2020,None

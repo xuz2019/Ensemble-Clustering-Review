@@ -1,0 +1,62 @@
+PaperID,Code,Authors
+G58,benchmark_local_code/fern2004solving,Xiaoli Zhang Fern and Carla E Brodley
+P43,benchmark_local_code/Topchy2004Mixture,Alexander Topchy et al
+C137,https://github.com/newbee-ML/clustering-ensemble--EAC,Ana LN Fred and Anil K Jain
+P44,benchmark_local_code/Topchy2005Models,Alexander Topchy et al
+W177,benchmark_local_code/hadjitodorov2006moderate,Stefan T Hadjitodorov et al
+W176,benchmark_local_code/asur2007ensemble,Sitaram Asur et al
+P40,benchmark_local_code/ayad2007cumulative,Hanan G Ayad and Mohamed S Kamel
+U65,benchmark_local_code/punera2008consensus,Kunal Punera and Joydeep Ghosh
+C135,benchmark_local_code/greene2009matrix,Derek Greene and Padraig Cunningham
+S42,benchmark_local_code/hore2009scalable,Prodip Hore et al
+U70,benchmark_local_code/avogadri2009fuzzy,Roberto Avogadri and Giorgio Valentini
+C133,benchmark_local_code/iam2010lce,Natthakan Iam-On et al
+W171,benchmark_local_code/vega2010weighted,Sandro Vega-Pons et al
+W173,benchmark_local_code/jia2011bagging,Jianhua Jia et al
+W117,https://github.com/Yazhou-Ren/WOEC,Yazhou Ren et al
+R65,benchmark_local_code/hussain2014multi,Syed Fawad Hussain et al
+S43,benchmark_local_code/minaei2014effects,Behrouz Minaei-Bidgoli et al
+C132,benchmark_local_code/zhong2015clustering,Caiming Zhong et al
+G53,https://github.com/huangdonghere/WEAC_GPMGLA,Dong Huang et al
+P42,benchmark_local_code/wu2014k,Junjie Wu et al
+C8,https://github.com/Li-Hongmin/Implementation-of-Robust-Spectral-Ensemble-Clustering,Zhiqiang Tao et al
+G55,https://github.com/huangdonghere/PTA_PTGP,Dong Huang et al
+P37,https://github.com/huangdonghere/ECFG,Dong Huang et al
+U66,benchmark_local_code/hu2016hierarchical,Jie Hu et al
+W174,benchmark_local_code/yang2015hybrid,Yun Yang and Jianmin Jiang
+C9,benchmark_local_code/tao2017ensemble,Zhiqiang Tao et al
+C10,https://github.com/Li-Hongmin/Implementation_of_Spectral_Ensemble_Clustering_via_Weighted_K-Means,Hongfu Liu et al
+U67,benchmark_local_code/li2017multigranulation,Feijiang Li et al
+C13,https://github.com/huangdonghere/LWEA_LWGP,Dong Huang et al
+C128,https://github.com/sudalvxin/Ensemble-Clustering,Jie Zhou et al
+S41,benchmark_local_code/yu2019three,Hong Yu et al
+C131,benchmark_local_code/bai2020multiple,Liang Bai et al
+S45,https://github.com/huangdonghere/USPEC_USENC,Dong Huang et al
+C112,https://github.com/jyh-learning/TensorClusteringEnsemble,Yuheng Jia et al
+C83,https://github.com/FeijiangLi/Code-GoT-a-growing-tree-model-for-clustering-ensemble-AAAI-21-,Feijiang Li et al
+G57,https://github.com/huangdonghere/ECPCS,Dong Huang et al
+G43,http://doctor-nobody.github.io/codes/TRCE_code.zip,Peng Zhou et al
+U60,benchmark_local_code/bagherinia2021reliability,Ali Bagherinia et al
+W16,http://doctor-nobody.github.io/codes/code_spce.rar,Peng Zhou et al
+G52,http://doctor-nobody.github.io/codes/code_CESHL.rar,Peng Zhou et al
+W168,https://github.com/huangdonghere/MDEC,Dong Huang et al
+C63,https://github.com/xuan7zhang/Multi-View-Ensemble-Clustering-via-Low-Rank-and-Sparse-Decomposition-from-Matrix-to-Tensor,Xuanqi Zhang et al
+C77,https://github.com/ManshengChen/Code-for-GTLEC-master,Man-Sheng Chen et al
+A2,http://doctor-nobody.github.io/codes/code_SCCABG.zip,Peng Zhou et al
+R55,https://github.com/haha1206/DMCE,Mingyu Zhao et al
+R51,https://github.com/wangyh082/scBGEDA,Yunhe Wang et al
+S44,https://github.com/huangdonghere/FastMICE,Dong Huang et al
+U49,https://github.com/FeijiangLi/Fuzzy-Ensemble-Clustering-Based-on-Self-Co-Association-and-Prototype-Propagation,Feijiang Li et al
+C68,https://github.com/ltyong/awec,Jiaxuan Xu et al
+C122,https://github.com/Siritao/EC-CMS,Yuheng Jia et al
+G42,http://doctor-nobody.github.io/codes/CEAM.zip,Peng Zhou et al
+R22,https://github.com/behnamy2010/Deep-Clustering,Sharon Saronian et al
+R19,https://github.com/liangchen98/JDCE,Chen Liang et al
+C21,https://github.com/xuz2019/SDGCA,Xu Zhang et al
+C50,https://github.com/zrx11/Towards-Balance-Adaptive-Weighted-Ensemble-Clustering,Runxin Zhang et al
+G9,https://github.com/scu-kdde/YACHT,Jiaxuan Xu et al
+P2,http://doctor-nobody.github.io/codes/FCE.7z,Peng Zhou et al
+P3,https://github.com/xuz2019/GPEC,Xu Zhang et al
+R14,https://github.com/Jarvisyan/CCEGAN-pytorch,Jie Yan et al
+R13,https://github.com/ManshengChen/Code-for-CEC-matser,Man-Sheng Chen et al
+S37,https://github.com/zrx11/Anchor-Based-Fast-Spectral-Ensemble-Clustering,Runxin Zhang et al
